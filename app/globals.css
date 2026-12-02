@@ -303,6 +303,34 @@ h2 em { color: var(--cobalt); }
 }
 .chip-text { color: #fff; font-weight: 700; font-size: 14px; }
 
+/* Email chooser (Gmail / Outlook / Yahoo / mail app / copy) */
+.email-menu { position: relative; display: inline-flex; }
+.email-pop {
+  position: absolute; top: calc(100% + 10px); left: 0; z-index: 20;
+  min-width: 230px;
+  padding: 8px;
+  background: var(--sand-light);
+  color: var(--espresso);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  display: flex; flex-direction: column;
+}
+.email-pop-label { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red); padding: 6px 12px 4px; }
+.footer .email-pop a,
+.footer .email-pop button {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0; border-radius: 12px;
+  background: none;
+  color: var(--espresso);
+  font: inherit; font-size: 14px; font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+.footer .email-pop a:hover,
+.footer .email-pop button:hover { background: var(--sand); color: var(--cobalt); }
+
 .wordmark-wrap { position: relative; padding: 72px clamp(16px, 3vw, 40px) 0; margin-bottom: -0.16em; }
 .wordmark {
   font-family: var(--font-display);

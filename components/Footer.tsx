@@ -1,5 +1,6 @@
 import { profile, nav, ticker, stickers } from "@/lib/content";
 import { ArrowUpRight, MailIcon, PhoneIcon } from "./icons";
+import EmailMenu from "./EmailMenu";
 
 function TickerRow({ hidden = false }: { hidden?: boolean }) {
   return (
@@ -30,9 +31,9 @@ export default function Footer() {
           <p>
             Need more booked calls and <em>less admin on your plate?</em> Let&apos;s talk.
           </p>
-          <a href={`mailto:${profile.email}`} className="btn btn-cobalt">
+          <EmailMenu email={profile.email} triggerClassName="btn btn-cobalt">
             Email Farouk<span className="btn-dot"><ArrowUpRight /></span>
-          </a>
+          </EmailMenu>
         </div>
 
         <div className="footer-col">
@@ -45,7 +46,9 @@ export default function Footer() {
 
         <div className="footer-col">
           <div className="eyebrow eyebrow-light">Get in Touch</div>
-          <a href={`mailto:${profile.email}`} className="contact-row"><span className="chip"><MailIcon /></span>{profile.email}</a>
+          <EmailMenu email={profile.email} triggerClassName="contact-row">
+            <span className="chip"><MailIcon /></span>{profile.email}
+          </EmailMenu>
           <a href={profile.phoneHref} className="contact-row"><span className="chip"><PhoneIcon /></span>{profile.phone}</a>
           <a href={profile.linkedinHref} target="_blank" rel="noopener noreferrer" className="contact-row"><span className="chip chip-text">in</span>{profile.linkedin}</a>
         </div>
