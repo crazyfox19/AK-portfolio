@@ -1,0 +1,126 @@
+// All site copy lives here. Edit this file to update the portfolio.
+
+export const profile = {
+  name: "Farouk Akharume",
+  initials: "FA",
+  role: "Virtual Assistant",
+  tagline: "Virtual Assistant · Appointment Setter · Lead Generation",
+  location: "Lagos, Nigeria",
+  availability: "Available for Remote Roles • Lagos, Nigeria",
+  email: "faroukakharume@gmail.com",
+  phone: "+234 915 731 4701",
+  phoneHref: "tel:+2349157314701",
+  linkedin: "linkedin.com/in/faroukakharume",
+  linkedinHref: "https://www.linkedin.com/in/faroukakharume",
+  designPortfolio: "https://my-single-portfolio.my.canva.site/farouk-akharume",
+  resume: "/Farouk-Akharume-Resume.pdf",
+  summary:
+    "Virtual assistant and appointment setter with 6+ years in remote admin support, outbound lead generation and customer service, including work for two US-based marketing firms.",
+};
+
+export const nav = [
+  { label: "Expertise", href: "#expertise" },
+  { label: "Metrics", href: "#metrics" },
+  { label: "Experience", href: "#experience" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const highlight = {
+  stats: [
+    { value: "100+", label: "Calls a day" },
+    { value: "91%", label: "CSAT rating" },
+  ],
+  note: "Previously with Reborn Marketing & The Maynard Group (US)",
+};
+
+export const metrics = [
+  { value: "6", accent: "+", suffix: " Years", label: "Remote support experience" },
+  { value: "100", accent: "+", suffix: "", label: "Outbound calls a day, 25% over target" },
+  { value: "22", accent: "%", suffix: "", label: "Cut in project consumable usage" },
+  { value: "4", accent: "", suffix: " Deals", label: "Closed in a single month" },
+];
+
+export const competencies = [
+  {
+    tag: "01 / Sales Support",
+    title: "Lead Generation & Appointment Setting",
+    body: "B2B prospect lists in Apollo and GoHighLevel, cold calling, cold email outreach, lead qualification and follow-up that turns into booked sales appointments.",
+    tone: "cobalt",
+    icon: "headset",
+  },
+  {
+    tag: "02 / Admin Support",
+    title: "Inbox, Calendar & Reporting",
+    body: "Email and calendar management, data entry, Excel trackers for inventory, logistics and finances, plus documents and presentations in Office and Google Workspace.",
+    tone: "sand",
+    icon: "calendar",
+  },
+  {
+    tag: "03 / Customer & Marketing",
+    title: "Customer Care & Social Media",
+    body: "Inbound and outbound calls, complaint resolution and clean customer records, plus social media management and on-brand graphics in Canva.",
+    tone: "espresso",
+    icon: "heart",
+  },
+] as const;
+
+export const experience = [
+  {
+    dates: "Nov 2025 — Apr 2026",
+    title: "Virtual Assistant / Business Development Officer",
+    company: "Kiamina Accounting Services, Port Harcourt",
+    body: "Qualified B2B prospects into a sales pipeline, ran cold email campaigns, managed social media and Canva graphics, and set up appointment booking that cut scheduling conflicts.",
+  },
+  {
+    dates: "Oct 2024 — Mar 2025",
+    title: "Assistant Operations Manager",
+    company: "Kegoz Oilsystem Limited, Lagos",
+    body: "Coordinated projects and staff follow-ups, built Excel trackers for inventory and logistics, and introduced a consumables system that cut usage by 22%.",
+  },
+  {
+    dates: "Aug 2024 — Jan 2025",
+    title: "Appointment Setter (Remote)",
+    company: "Reborn Marketing, California, US",
+    body: "Made 100+ outbound calls a day over VoIP, beating the daily target by 25%, and booked and rescheduled sales appointments around client availability.",
+  },
+  {
+    dates: "May 2022 — May 2024",
+    title: "Virtual Assistant (Freelance, Remote)",
+    company: "Self-employed, Lagos",
+    body: "Ran client inboxes with a filing system that cut clutter by 83%, managed calendars, and built Excel financial reports that supported cost reductions.",
+  },
+  {
+    dates: "Sep 2021 — Mar 2022",
+    title: "Lead Generator / Appointment Setter (Remote)",
+    company: "The Maynard Group, California, US",
+    body: "Built lead lists in Apollo and GoHighLevel, made 90+ cold calls a day, beat monthly targets and closed 4 deals in one month.",
+  },
+  {
+    dates: "Oct 2019 — Dec 2021",
+    title: "Customer Service Representative",
+    company: "Sytiamo Technology Limited, Lagos",
+    body: "Handled 60+ customer calls a day, resolved complaints and beat the satisfaction KPI with a 91% rating.",
+  },
+];
+
+export const education = {
+  degree: "BEng, Electrical/Electronic Engineering",
+  school: "University of Benin, Benin City",
+  tools: "GoHighLevel · Apollo · Excel · Google Workspace · Canva · ChatGPT · Claude · HeyGen · VoIP",
+};
+
+export const ticker = [
+  { text: "Lead Generation", italic: false },
+  { text: "Appointment Setting", italic: true },
+  { text: "Cold Calling", italic: false },
+  { text: "Inbox & Calendar", italic: true },
+  { text: "CRM Management", italic: false },
+  { text: "Customer Care", italic: true },
+];
+
+export const stickers = [
+  { label: "Lead Gen", tone: "cobalt", pos: "s1" },
+  { label: "Appointments", tone: "red", pos: "s2" },
+  { label: "Remote", tone: "tint", pos: "s3" },
+  { label: "Available", tone: "sand", pos: "s4" },
+] as const;
