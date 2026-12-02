@@ -4,7 +4,7 @@ export const profile = {
   name: "Farouk Akharume",
   initials: "FA",
   role: "Virtual Assistant",
-  tagline: "Virtual Assistant · Appointment Setter · Lead Generation",
+  tagline: "Admin · Sales · Leads",
   location: "Lagos, Nigeria",
   availability: "Available for Remote Roles • Lagos, Nigeria",
   email: "faroukakharume@gmail.com",
@@ -12,10 +12,9 @@ export const profile = {
   phoneHref: "tel:+2349157314701",
   linkedin: "linkedin.com/in/faroukakharume",
   linkedinHref: "https://www.linkedin.com/in/faroukakharume",
-  designPortfolio: "https://my-single-portfolio.my.canva.site/farouk-akharume",
   resume: "/Farouk-Akharume-Resume.pdf",
   summary:
-    "Virtual assistant and appointment setter with 6+ years in remote admin support, outbound lead generation and customer service, including work for two US-based marketing firms.",
+    "Virtual assistant and appointment setter with 5+ years in remote admin support, outbound lead generation and customer service, including work for two US-based marketing firms.",
 };
 
 export const nav = [
@@ -30,30 +29,34 @@ export const highlight = {
     { value: "100+", label: "Calls a day" },
     { value: "91%", label: "CSAT rating" },
   ],
-  note: "Previously with Reborn Marketing & The Maynard Group (US)",
+  previously: [
+    "A freelance virtual assistant",
+    "With a telesales marketing agency",
+    "An assistant operations manager at an oil and gas firm",
+  ],
 };
 
 export const metrics = [
-  { value: "6", accent: "+", suffix: " Years", label: "Remote support experience" },
-  { value: "100", accent: "+", suffix: "", label: "Outbound calls a day, 25% over target" },
+  { value: "5", accent: "+", suffix: " Years", label: "Remote support experience" },
+  { value: "100", accent: "+", suffix: "", label: "Outbound calls a day" },
   { value: "22", accent: "%", suffix: "", label: "Cut in project consumable usage" },
-  { value: "4", accent: "", suffix: " Deals", label: "Closed in a single month" },
+  { value: "91", accent: "%", suffix: "", label: "Customer satisfaction rate" },
 ];
 
 export const competencies = [
   {
-    tag: "01 / Sales Support",
-    title: "Lead Generation & Appointment Setting",
-    body: "B2B prospect lists in Apollo and GoHighLevel, cold calling, cold email outreach, lead qualification and follow-up that turns into booked sales appointments.",
+    tag: "01 / Admin Support",
+    title: "Inbox, Calendar & Reporting",
+    body: "Email and calendar management, data entry, research, Excel trackers for inventory, logistics and finances, plus documents and presentations in Office and Google Workspace.",
     tone: "cobalt",
-    icon: "headset",
+    icon: "calendar",
   },
   {
-    tag: "02 / Admin Support",
-    title: "Inbox, Calendar & Reporting",
-    body: "Email and calendar management, data entry, Excel trackers for inventory, logistics and finances, plus documents and presentations in Office and Google Workspace.",
+    tag: "02 / Sales Support",
+    title: "Lead Generation & Appointment Setting",
+    body: "B2B prospect lists in Apollo and GoHighLevel, cold calling, cold email outreach, lead qualification and follow-up that turns into booked sales appointments.",
     tone: "sand",
-    icon: "calendar",
+    icon: "headset",
   },
   {
     tag: "03 / Customer & Marketing",
@@ -69,13 +72,13 @@ export const experience = [
     dates: "Nov 2025 — Apr 2026",
     title: "Virtual Assistant / Business Development Officer",
     company: "Kiamina Accounting Services, Port Harcourt",
-    body: "Qualified B2B prospects into a sales pipeline, ran cold email campaigns, managed social media and Canva graphics, and set up appointment booking that cut scheduling conflicts.",
+    body: "Qualified B2B prospects into a sales pipeline, ran cold email campaigns, grew the firm's social media with on-brand Canva graphics, used ChatGPT, Claude and HeyGen to speed up content, and set up appointment booking that cut scheduling conflicts.",
   },
   {
     dates: "Oct 2024 — Mar 2025",
     title: "Assistant Operations Manager",
     company: "Kegoz Oilsystem Limited, Lagos",
-    body: "Coordinated projects and staff follow-ups, built Excel trackers for inventory and logistics, and introduced a consumables system that cut usage by 22%.",
+    body: "Oversaw operational reports and staff tasks, built Excel trackers for inventory and logistics, introduced a consumables system that cut usage by 22%, and saved thousands on wages through attendance and daily-rate analysis.",
   },
   {
     dates: "Aug 2024 — Jan 2025",
@@ -106,21 +109,21 @@ export const experience = [
 export const education = {
   degree: "BEng, Electrical/Electronic Engineering",
   school: "University of Benin, Benin City",
-  tools: "GoHighLevel · Apollo · Excel · Google Workspace · Canva · ChatGPT · Claude · HeyGen · VoIP",
+  tools: "Monday.com · Zoho CRM · GoHighLevel · Apollo · Excel · Google Workspace · Canva · ChatGPT · Claude · HeyGen · VoIP",
 };
 
 export const ticker = [
-  { text: "Lead Generation", italic: false },
+  { text: "Admin Support", italic: false },
   { text: "Appointment Setting", italic: true },
-  { text: "Cold Calling", italic: false },
-  { text: "Inbox & Calendar", italic: true },
-  { text: "CRM Management", italic: false },
-  { text: "Customer Care", italic: true },
+  { text: "Lead Generation", italic: false },
+  { text: "Cold Calling", italic: true },
+  { text: "Inbox & Calendar", italic: false },
+  { text: "CRM Management", italic: true },
+  { text: "Customer Care", italic: false },
 ];
 
 export const stickers = [
-  { label: "Lead Gen", tone: "cobalt", pos: "s1" },
-  { label: "Appointments", tone: "red", pos: "s2" },
+  { label: "Appointments", tone: "red", pos: "s1" },
+  { label: "Available", tone: "sand", pos: "s2" },
   { label: "Remote", tone: "tint", pos: "s3" },
-  { label: "Available", tone: "sand", pos: "s4" },
 ] as const;

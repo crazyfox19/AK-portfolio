@@ -32,9 +32,6 @@ export default function Hero() {
             <a href={profile.resume} download className="btn btn-cobalt">
               Download Resume<span className="btn-dot"><DownloadIcon /></span>
             </a>
-            <a href={profile.designPortfolio} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-              View Design Portfolio <ArrowUpRight size={12} />
-            </a>
           </div>
         </div>
 
@@ -78,7 +75,14 @@ export default function Hero() {
                 </div>
               ))}
             </div>
-            <div className="muted tiny">{highlight.note}</div>
+            <div className="highlight-prev">
+              <div className="highlight-prev-label">Previously</div>
+              <ul>
+                {highlight.previously.map((p) => (
+                  <li key={p} className="muted tiny">{p}</li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </div>

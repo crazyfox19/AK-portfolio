@@ -180,6 +180,10 @@ h2 em { color: var(--cobalt); }
 }
 .highlight-name { font-family: var(--font-serif); font-size: 26px; line-height: 1.1; margin-bottom: 4px; }
 .highlight-stats { display: flex; gap: 28px; padding-top: 12px; border-top: 1px solid var(--sand-deep); }
+.highlight-prev-label { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--espresso); margin-bottom: 4px; }
+.highlight-prev ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.highlight-prev li { position: relative; padding-left: 12px; line-height: 1.4; }
+.highlight-prev li::before { content: "✦"; position: absolute; left: 0; font-size: 8px; top: 3px; color: var(--red); }
 
 /* ───────── Metrics ───────── */
 .metrics {
@@ -292,7 +296,7 @@ h2 em { color: var(--cobalt); }
 }
 .chip-text { color: #fff; font-weight: 700; font-size: 14px; }
 
-.wordmark-wrap { position: relative; padding: 48px clamp(16px, 3vw, 40px) 0; margin-bottom: -0.16em; }
+.wordmark-wrap { position: relative; padding: 72px clamp(16px, 3vw, 40px) 0; margin-bottom: -0.16em; }
 .wordmark {
   font-family: var(--font-display);
   font-weight: 800;
@@ -315,10 +319,10 @@ h2 em { color: var(--cobalt); }
 .sticker-red { background: var(--red); color: #fff; }
 .sticker-tint { background: var(--cobalt-tint); color: var(--espresso); }
 .sticker-sand { background: var(--sand-deep); color: var(--espresso); }
-.s1 { top: 56px; left: 9%; transform: rotate(-10deg); }
-.s2 { top: 40%; left: 44%; transform: rotate(8deg); }
-.s3 { top: 52px; right: 12%; transform: rotate(12deg); }
-.s4 { bottom: 22%; right: 4%; transform: rotate(-6deg); }
+/* Stickers sit in the strip above the wordmark, never over the letters */
+.s1 { top: 22px; left: 22%; transform: translateX(-50%) rotate(-8deg); }
+.s2 { top: 16px; left: 50%; transform: translateX(-50%) rotate(5deg); }
+.s3 { top: 22px; left: 76%; transform: translateX(-50%) rotate(-6deg); }
 
 .footer-bottom {
   position: relative;
@@ -343,7 +347,6 @@ h2 em { color: var(--cobalt); }
   .spark-b { display: none; }
   .metrics { margin-top: 0; }
   .role-alt { margin-left: 0; }
-  .s2, .s4 { display: none; }
 }
 @media (max-width: 560px) {
   .brand-sub { display: none; }
@@ -353,7 +356,10 @@ h2 em { color: var(--cobalt); }
   .card { min-height: 0; }
   .role { flex-direction: column; gap: 10px; padding: 22px; }
   .footer-cta p { font-size: 24px; }
-  .sticker { display: none; }
+  .wordmark-wrap { padding-top: 52px; }
+  .sticker { font-size: 11px; padding: 6px 11px; }
+  .s1, .s3 { top: 18px; }
+  .s2 { top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
