@@ -55,10 +55,11 @@ export function MailIcon() {
   );
 }
 
-export function PhoneIcon() {
+export function WhatsAppIcon() {
   return (
-    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" strokeWidth="1.5">
-      <path d="M3 2h3l1.5 3.5-2 1.2a8 8 0 004 4l1.2-2L14 10v3a1 1 0 01-1 1A11 11 0 012 3a1 1 0 011-1z" />
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.6" strokeLinejoin="round">
+      <path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 12 20.5a8.4 8.4 0 0 1-4.1-1.1z" />
+      <path d="M9 8.2c0-.4.3-.7.7-.7h.8l.9 2.1-.9.7a4.5 4.5 0 0 0 2.3 2.3l.7-.9 2.1.9v.8c0 .4-.3.7-.7.7A6.6 6.6 0 0 1 9 8.2z" fill="#fff" stroke="none" />
     </svg>
   );
 }

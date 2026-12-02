@@ -9,7 +9,7 @@ export const profile = {
   availability: "Available for Remote Roles • Lagos, Nigeria",
   email: "faroukakharume@gmail.com",
   phone: "+234 915 731 4701",
-  phoneHref: "tel:+2349157314701",
+  whatsappHref: "https://wa.me/2349157314701",
   linkedin: "linkedin.com/in/faroukakharume",
   linkedinHref: "https://www.linkedin.com/in/faroukakharume",
   resume: "/Farouk-Akharume-Resume.pdf",

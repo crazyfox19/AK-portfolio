@@ -1,5 +1,5 @@
 import { profile, nav, ticker, stickers } from "@/lib/content";
-import { ArrowUpRight, MailIcon, PhoneIcon } from "./icons";
+import { ArrowUpRight, MailIcon, WhatsAppIcon } from "./icons";
 import EmailMenu from "./EmailMenu";
 
 function TickerRow({ hidden = false }: { hidden?: boolean }) {
@@ -49,7 +49,16 @@ export default function Footer() {
           <EmailMenu email={profile.email} triggerClassName="contact-row">
             <span className="chip"><MailIcon /></span>{profile.email}
           </EmailMenu>
-          <a href={profile.phoneHref} className="contact-row"><span className="chip"><PhoneIcon /></span>{profile.phone}</a>
+          <a
+            href={profile.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="contact-row"
+            aria-label={`Chat with ${profile.name} on WhatsApp, ${profile.phone}`}
+            title="Chat on WhatsApp"
+          >
+            <span className="chip"><WhatsAppIcon /></span>{profile.phone}
+          </a>
           <a href={profile.linkedinHref} target="_blank" rel="noopener noreferrer" className="contact-row"><span className="chip chip-text">in</span>{profile.linkedin}</a>
         </div>
       </div>
