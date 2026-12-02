@@ -7,7 +7,7 @@ export default function Experience() {
       <div className="exp-side">
         <div className="eyebrow eyebrow-red">• Professional Timeline •</div>
         <h2>
-          Five+ years of <em>remote support, calls &amp; operations</em>
+          Six years of <em>remote support, calls &amp; operations</em>
         </h2>
         <Squiggle />
         <div className="edu">

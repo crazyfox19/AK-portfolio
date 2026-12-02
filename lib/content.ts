@@ -14,7 +14,7 @@ export const profile = {
   linkedinHref: "https://www.linkedin.com/in/faroukakharume",
   resume: "/Farouk-Akharume-Resume.pdf",
   summary:
-    "Virtual assistant and appointment setter with 5+ years in remote admin support, outbound lead generation and customer service, including work for two US-based marketing firms.",
+    "Virtual assistant and appointment setter with 6+ years in remote admin support, outbound lead generation and customer service, including work for two US-based marketing firms.",
 };
 
 export const nav = [
