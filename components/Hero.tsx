@@ -49,39 +49,41 @@ export default function Hero() {
           <Sparkle size={40} color="#8FAEFF" className="spark spark-a" />
           <Sparkle size={22} color="#C9545C" className="spark spark-b" />
 
-          <div className="badge" aria-hidden="true">
-            <svg className="badge-ring" viewBox="0 0 120 120" width="120" height="120">
-              <defs>
-                <path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
-              </defs>
-              <text>
-                <textPath href="#badge-circle" textLength="274" lengthAdjust="spacing">ADMIN ✦ SALES ✦ LEADS ✦</textPath>
-              </text>
-            </svg>
-            <Sparkle size={22} color="#FFFFFF" className="badge-star" />
-          </div>
+          <div className="hero-stack">
+            <div className="badge" aria-hidden="true">
+              <svg className="badge-ring" viewBox="0 0 120 120" width="120" height="120">
+                <defs>
+                  <path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+                </defs>
+                <text>
+                  <textPath href="#badge-circle" textLength="274" lengthAdjust="spacing">ADMIN ✦ SALES ✦ LEADS ✦ </textPath>
+                </text>
+              </svg>
+              <Sparkle size={22} color="#FFFFFF" className="badge-star" />
+            </div>
 
-          <div className="highlight">
-            <div className="eyebrow eyebrow-red">Profile Highlight</div>
-            <div>
-              <div className="highlight-name">{profile.name}</div>
-              <div className="muted small">{profile.tagline}</div>
-            </div>
-            <div className="highlight-stats">
-              {highlight.stats.map((s) => (
-                <div key={s.label}>
-                  <div className="serif-num">{s.value}</div>
-                  <div className="muted tiny">{s.label}</div>
-                </div>
-              ))}
-            </div>
-            <div className="highlight-prev">
-              <div className="highlight-prev-label">Previously</div>
-              <ul>
-                {highlight.previously.map((p) => (
-                  <li key={p} className="muted tiny">{p}</li>
+            <div className="highlight">
+              <div className="eyebrow eyebrow-red">Profile Highlight</div>
+              <div>
+                <div className="highlight-name">{profile.name}</div>
+                <div className="muted small">{profile.tagline}</div>
+              </div>
+              <div className="highlight-stats">
+                {highlight.stats.map((s) => (
+                  <div key={s.label}>
+                    <div className="serif-num">{s.value}</div>
+                    <div className="muted tiny">{s.label}</div>
+                  </div>
                 ))}
-              </ul>
+              </div>
+              <div className="highlight-prev">
+                <div className="highlight-prev-label">Previously</div>
+                <ul>
+                  {highlight.previously.map((p) => (
+                    <li key={p} className="muted tiny">{p}</li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </div>
