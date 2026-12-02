@@ -4,7 +4,7 @@ export const profile = {
   name: "Farouk Akharume",
   initials: "FA",
   role: "Virtual Assistant",
-  tagline: "Admin · Sales · Leads",
+  tagline: "Virtual Assistant · Appointment Setter · Lead Generation",
   location: "Lagos, Nigeria",
   availability: "Available for Remote Roles • Lagos, Nigeria",
   email: "faroukakharume@gmail.com",

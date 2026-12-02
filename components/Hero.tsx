@@ -55,7 +55,7 @@ export default function Hero() {
                 <path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
               </defs>
               <text>
-                <textPath href="#badge-circle" textLength="274" lengthAdjust="spacing">LEADS ✦ CALLS ✦ BOOKINGS ✦ </textPath>
+                <textPath href="#badge-circle" textLength="274" lengthAdjust="spacing">ADMIN ✦ SALES ✦ LEADS ✦</textPath>
               </text>
             </svg>
             <Sparkle size={22} color="#FFFFFF" className="badge-star" />
